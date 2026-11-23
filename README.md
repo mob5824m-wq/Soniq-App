@@ -1,1 +1,1 @@
-**Soniq App**
+# Soniq App

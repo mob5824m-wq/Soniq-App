@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 108 108" role="img" aria-label="Soniq Music logo">
+  <!-- Deep OLED carbon-black icon tile with subtle outline for light/dark backgrounds -->
+  <rect x="2" y="2" width="104" height="104" rx="24" fill="#030303" stroke="#2B2B2B" stroke-width="1" />
+  <!-- YT Music crimson disc -->
+  <circle cx="54" cy="54" r="38" fill="#FF0033" />
+  <!-- Concentric vinyl grooves -->
+  <circle cx="54" cy="54" r="33.8" fill="none" stroke="#B00022" stroke-width="1.1" />
+  <circle cx="54" cy="54" r="31.0" fill="none" stroke="#B00022" stroke-width="1.1" />
+  <!-- Soundwave bars + fused play triangle -->
+  <path fill="#FFFFFF" d="M36.0,46.9A2.6,2.6 0 0,1 38.6,49.5L38.6,58.5A2.6,2.6 0 0,1 33.4,58.5L33.4,49.5A2.6,2.6 0 0,1 36.0,46.9Z" />
+  <path fill="#FFFFFF" d="M45.0,40.7A2.6,2.6 0 0,1 47.6,43.3L47.6,64.7A2.6,2.6 0 0,1 42.4,64.7L42.4,43.3A2.6,2.6 0 0,1 45.0,40.7Z" />
+  <path fill="#FFFFFF" d="M51.4,37.2A2.6,2.6 0 0,1 56.6,37.2L56.6,41.94L73.4,51.64A2.73,2.73 0 0,1 73.4,56.36L56.6,66.06L56.6,70.8A2.6,2.6 0 0,1 51.4,70.8Z" />
+</svg>

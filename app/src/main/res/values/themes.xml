@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SoniqApp" parent="@style/Theme.SoniqBase">
+        <item name="android:windowBackground">@color/ytm_background</item>
+        <item name="android:colorBackground">@color/ytm_background</item>
+        <item name="android:colorPrimary">@color/ytm_background</item>
+        <item name="android:colorPrimaryDark">@color/ytm_background</item>
+        <item name="android:colorAccent">@color/ytm_accent</item>
+        <item name="android:colorControlActivated">@color/ytm_accent</item>
+    </style>
+</resources>

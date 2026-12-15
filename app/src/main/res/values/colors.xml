@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#FF030303</color>
+    <color name="ytm_background">#FF030303</color>
+    <color name="ytm_surface">#FF141414</color>
+    <color name="ytm_surface_elevated">#FF181818</color>
+    <color name="ytm_surface_high">#FF212121</color>
+    <color name="ytm_outline">#FF2B2B2B</color>
+    <color name="ytm_accent">#FFFF0033</color>
+    <color name="ytm_accent_text">#FFFF4D6D</color>
+    <color name="ytm_accent_soft">#33FF0033</color>
+    <color name="ytm_secondary">#FF3EA6FF</color>
+    <color name="ytm_text_primary">#FFFFFFFF</color>
+    <color name="ytm_text_dim">#FFAAAAAA</color>
+    <color name="ytm_text_faint">#FF888888</color>
+</resources>

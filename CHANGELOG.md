@@ -8,6 +8,9 @@ All notable changes to Soniq App are documented here. The format follows
 ## [Unreleased]
 
 ### Added
+- Soniq soundwave-play disc brand logo (`docs/logo.svg`) and matching Android
+  adaptive + Material You monochrome launcher icons (`ic_launcher_foreground.xml`,
+  `ic_launcher_monochrome.xml`).
 - Initial Soniq App repository scaffold built on Soniq Base (`:soniq-base`),
   with CI/release workflows, release automation, and generic framework hooks for
   full palette/typography customization, scrubber & mini-player progress styling,

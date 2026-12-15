@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/logo.svg" width="120" height="120" alt="Soniq App Logo" />
+</p>
+
 # Soniq App
 
 **Soniq App** is a YT Music-themed Android music and podcast player built on
